@@ -128,3 +128,7 @@ tests/               pytest suite for the simulation code
 6. Gonon et al. (2024). [Computing systemic risk measures with graph neural networks](https://arxiv.org/abs/2410.07222). arXiv:2410.07222.
 
 The Kaggle data is subject to the [competition rules](https://www.kaggle.com/c/optiver-realized-volatility-prediction/rules).
+
+## License
+
+MIT. See [LICENSE](LICENSE).

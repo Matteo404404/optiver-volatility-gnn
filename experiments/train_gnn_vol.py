@@ -289,8 +289,8 @@ def main(cfg: dict):
 
     # Save results CSV
     results_df = pd.DataFrame(results)
-    results_df.to_csv("results_gnn_vol.csv", index=False)
-    print("\nResults saved to results_gnn_vol.csv")
+    results_df.to_csv("results/results_gnn_vol.csv", index=False)
+    print("\nResults saved to results/results_gnn_vol.csv")
 
 
 # ---------------------------------------------------------------------------

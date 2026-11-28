@@ -183,8 +183,8 @@ def main():
          "mae":   mae(true, pred)}
         for name, (pred, true) in results.items()
     ]
-    pd.DataFrame(rows).to_csv("results_final.csv", index=False)
-    print("Saved to results_final.csv")
+    pd.DataFrame(rows).to_csv("results/results_final.csv", index=False)
+    print("Saved to results/results_final.csv")
 
 
 if __name__ == "__main__":

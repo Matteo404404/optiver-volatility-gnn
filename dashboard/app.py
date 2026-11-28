@@ -101,7 +101,7 @@ def load_predictions():
     if gnn_path.exists():
         gnn_df = pd.read_parquet(gnn_path)
         df = df.merge(gnn_df[["stock_id","time_id","gnn_pred"]], on=["stock_id","time_id"], how="left")
-    results_csv = Path(__file__).resolve().parents[1] / "results_final.csv"
+    results_csv = RESULTS_DIR / "results_final.csv"
     w_lgb, w_gnn = 0.623, 0.377
     if results_csv.exists():
         res_df = pd.read_csv(results_csv)

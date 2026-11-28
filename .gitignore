@@ -26,10 +26,7 @@ venv.bak/
 # VS Code
 .vscode/
 *.code-workspace
-src/analysis/tempCodeRunnerFile.py
-src/models/tempCodeRunnerFile.py
-src/features/tempCodeRunnerFile.py
-experiments/tempCodeRunnerFile.py
+tempCodeRunnerFile.py
 
 # Data (too large for GitHub)
 data/raw/

@@ -9,7 +9,7 @@ from torch_geometric.loader import DataLoader
 from src.dataset import build_dataset_in_memory
 from src.models.gnn_sage_gat import GraphSAGEModel
 from src.models.mlp_baseline import MLPBaseline
-from train import train, evaluate
+from src.train import train, evaluate
 
 
 def main():

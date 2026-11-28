@@ -30,7 +30,7 @@ from src.features.lob_features   import PROCESSED_DIR
 from src.features.correlation_graph import build_graphs, NODE_FEATURE_COLS
 from src.models.gnn_volatility    import build_model
 from src.metrics import rmspe_torch as _rmspe_torch, r2_score_torch
-from train import EarlyStopping
+from src.train import EarlyStopping
 
 
 # ---------------------------------------------------------------------------

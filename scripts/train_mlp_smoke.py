@@ -5,7 +5,7 @@ if ROOT not in sys.path:
 
 from src.dataset import build_dataset_in_memory
 from src.models.mlp_baseline import MLPBaseline
-from train import train
+from src.train import train
 
 
 def main():

@@ -8,7 +8,7 @@ from torch_geometric.loader import DataLoader
 
 from src.dataset import build_dataset_in_memory
 from src.models.gnn_sage_gat import GraphSAGEModel
-from train import train, evaluate, compute_target_stats
+from src.train import train, evaluate, compute_target_stats
 
 
 def main():

@@ -274,12 +274,6 @@ def build_feature_matrix(
 
 
 
-# ---------------------------------------------------------------------------
-# Quick test
-# ---------------------------------------------------------------------------
-
-
 if __name__ == "__main__":
-    df = build_feature_matrix(max_stocks=5, save=False)
+    df = build_feature_matrix(save=True)
     print(df.head())
-    print(df.describe())

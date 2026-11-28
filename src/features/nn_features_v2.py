@@ -190,5 +190,4 @@ if __name__ == "__main__":
         base = PROCESSED_DIR / "features.parquet"
 
     df     = pd.read_parquet(base)
-    result = compute_nn_features_v2(df, n_neighbors=50, save=True)
-    print(result[new_cols[:5]].describe())
+    compute_nn_features_v2(df, n_neighbors=50, save=True)

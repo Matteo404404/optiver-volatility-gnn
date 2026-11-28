@@ -1,12 +1,12 @@
 """
 train_gnn_vol.py
 ================
-Train and compare GATv2 / SAGE / GIN on the dynamic stock correlation graph.
+Train the GraphSAGE volatility model on the dynamic stock correlation graph.
 
 Usage
 -----
 python experiments/train_gnn_vol.py
-python experiments/train_gnn_vol.py --model gatv2 --hidden 128 --epochs 100
+python experiments/train_gnn_vol.py --hidden 128 --epochs 100
 """
 
 from __future__ import annotations
